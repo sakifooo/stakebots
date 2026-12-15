@@ -1,0 +1,15 @@
+# Robots.txt for Stake Bot Predictor
+# https://stakebotpredictor.com
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://stakebotpredictor.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Block admin/api paths
+Disallow: /api/
+Disallow: /admin/
