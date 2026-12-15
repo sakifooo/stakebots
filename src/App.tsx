@@ -259,7 +259,7 @@ export default function App() {
   const [paymentId, setPaymentId] = useState<string>('');
   const [isSendingRequest, setIsSendingRequest] = useState(false);
   const [isSuccessOpen, setIsSuccessOpen] = useState(false);
-  const [licenseKey, setLicenseKey] = useState('STAKE-VIP-9948-2026');
+  const [licenseKey, setLicenseKey] = useState('STAKE-VIP-9948-2027');
   const [isDownloading, setIsDownloading] = useState(false);
 
   // Demo Predictor state
@@ -546,7 +546,7 @@ export default function App() {
               <div className="flex items-center gap-2 mt-0.5">
                 <span className="inline-block w-2 h-2 rounded-full bg-[#00ffaa] animate-ping" />
                 <span className="text-xs uppercase font-semibold tracking-wider text-[#00ffaa]">
-                  2026 • Official Predictor
+                  2027 • Official Predictor
                 </span>
               </div>
             </div>
@@ -632,7 +632,7 @@ export default function App() {
           <h1 className="text-4xl sm:text-6xl md:text-7xl font-black tracking-tight leading-[1.08] mb-6">
             <span className="text-gradient-hero">97.8% WIN RATE</span>
             <br />
-            <span className="text-white">STAKE.COM 2026</span>
+            <span className="text-white">STAKE.COM 2027</span>
           </h1>
 
           <p className="text-lg sm:text-2xl text-[#a0a0d0] font-normal max-w-2xl mx-auto mb-10 leading-relaxed">
@@ -1350,7 +1350,7 @@ export default function App() {
                 {
                   icon: '🔄',
                   title: 'Free Updates',
-                  desc: 'All 2026 and future engine updates pushed automatically.',
+                  desc: 'All 2027 and future engine updates pushed automatically.',
                 },
                 {
                   icon: '🛡️',
