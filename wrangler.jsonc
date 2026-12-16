@@ -2,7 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "stakebots",
   "compatibility_date": "2026-12-16",
-  "main": "src/worker.js",
+  "main": "src/workers.js",
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
