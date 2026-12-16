@@ -63,6 +63,32 @@ export default {
       }
     }
 
+
+    if (url.pathname === "/api/test-notify" && request.method === "POST") {
+  if (request.headers.get("Authorization") !== `Bearer ${env.TEST_KEY}`) {
+    return Response.json({ error: "Unauthorized" }, { status: 401 });
+  }
+
+  if (!env.BOT_TOKEN || !env.CHAT_ID) {
+    return Response.json({ error: "Missing Telegram settings" }, { status: 500 });
+  }
+
+  const telegram = await fetch(
+    `https://api.telegram.org/bot${env.BOT_TOKEN}/sendMessage`,
+    {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        chat_id: env.CHAT_ID,
+        text: "✅ Cloudflare Worker connected successfully to Telegram!"
+      })
+    }
+  );
+
+  const result = await telegram.json();
+  return Response.json(result, { status: result.ok ? 200 : 502 });
+}
+    
     // Serve the website
     return env.ASSETS.fetch(request);
   }
