@@ -381,15 +381,7 @@ app.get('/api/payments', (req, res) => {
   res.json({ version: 'v2', payments, telegramConfigured: Boolean(BOT_TOKEN && CHAT_ID) });
 });
 
-app.get('/api/debug-env', (req, res) => {
-  res.json({
-    hasBotToken: Boolean(process.env.BOT_TOKEN),
-    hasChatId: Boolean(process.env.CHAT_ID),
-    similarKeys: Object.keys(process.env).filter(
-      (k) => k.toUpperCase().includes('BOT') || k.toUpperCase().includes('CHAT')
-    ),
-  });
-});
+
 
 // ─────────────────────────────────────────────
 // SERVE FRONTEND (Vite Middleware in dev / static in prod)
