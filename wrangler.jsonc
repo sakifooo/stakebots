@@ -6,6 +6,12 @@
   "vars": {
     "CHAT_ID": "6280782710"
   },
+  "kv_namespaces": [
+    {
+      "binding": "ORDERS",
+      "id": "PUT_YOUR_NAMESPACE_ID_HERE"
+    }
+  ],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
