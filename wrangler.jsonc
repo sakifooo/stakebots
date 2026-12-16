@@ -3,18 +3,8 @@
   "name": "stakebots",
   "compatibility_date": "2026-12-16",
   "main": "src/workers.js",
-  "vars": {
-    "CHAT_ID": "6280782710"
-  },
-  "kv_namespaces": [
-    {
-      "binding": "ORDERS",
-      "id": "a383c5ca9e874c96a0a316c64f1491ec"
-    }
-  ],
   "assets": {
     "directory": "./dist",
-    "binding": "ASSETS",
-    "run_worker_first": true
+    "binding": "ASSETS"
   }
 }
