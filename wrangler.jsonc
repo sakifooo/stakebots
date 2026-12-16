@@ -3,6 +3,9 @@
   "name": "stakebots",
   "compatibility_date": "2026-12-16",
   "main": "src/workers.js",
+  "vars": {
+    "CHAT_ID": "6280782710"
+  },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
