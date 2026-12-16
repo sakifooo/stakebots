@@ -378,7 +378,7 @@ app.post('/api/reject/:id', (req, res) => {
 });
 
 app.get('/api/payments', (req, res) => {
-  res.json({ payments, telegramConfigured: Boolean(BOT_TOKEN && CHAT_ID) });
+  res.json({ version: 'v2', payments, telegramConfigured: Boolean(BOT_TOKEN && CHAT_ID) });
 });
 
 app.get('/api/debug-env', (req, res) => {
